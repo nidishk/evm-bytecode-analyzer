@@ -1,3 +1,8 @@
 [package]
 name = "evm-bytecode-analyzer"
 version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+
+[dev-dependencies]
